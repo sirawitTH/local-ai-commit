@@ -95,7 +95,8 @@ const PROVIDERS = {
     maxDiffChars: MAX_ARG_PROMPT_CHARS,
     command: findAntigravity,
     invocation(prompt) {
-      const model = config().get('antigravityModel');
+      const configured = (config().get('antigravityModel') || '').trim();
+      const model = /^auto$/i.test(configured) ? '' : configured;
       // agy has no system prompt flag and ignores stdin, so everything goes in the prompt
       // argument. Plan mode keeps the agent read-only.
       return {

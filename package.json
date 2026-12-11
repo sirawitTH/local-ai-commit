@@ -79,8 +79,8 @@
         },
         "localAiCommit.antigravityModel": {
           "type": "string",
-          "default": "gemini-3.8-flash-low",
-          "description": "Model ID passed to `agy --model` (run `agy models` to list them). Leave empty to use the CLI's default model."
+          "default": "",
+          "description": "Model ID passed to `agy --model` (run `agy models` to list them). Leave empty (or set to `auto`) to use the CLI's default model."
         },
         "localAiCommit.antigravityPath": {
           "type": "string",

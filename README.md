@@ -64,7 +64,7 @@ Then open the project in VS Code and press F5 to run the extension in a new Exte
 | `localAiCommit.instructions` | empty | Extra instructions for the AI model |
 | `localAiCommit.claudeModel` | `haiku` | Model used for `claude --model` |
 | `localAiCommit.claudePath` | empty | Custom path to a Claude CLI executable |
-| `localAiCommit.antigravityModel` | `gemini-3.8-flash-low` | Model used for `agy --model` |
+| `localAiCommit.antigravityModel` | empty | Model used for `agy --model` (leave empty or `auto` for the CLI's default model) |
 | `localAiCommit.antigravityPath` | empty | Custom path to an Antigravity CLI executable |
 
 ## Build and package
