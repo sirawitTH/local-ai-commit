@@ -2,7 +2,7 @@
   "name": "local-ai-commit",
   "displayName": "Local AI Commit",
   "description": "Generate git commit messages from the Source Control view with the AI CLI you already have: Claude Code or Antigravity.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "local",
   "license": "MIT",
   "engines": {
